@@ -273,3 +273,5 @@
 2026-11-27 -- 62 min (Swedish - Hörförståelse Brandman Sam)
 2026-11-28 -- 43 min (English Q&A practice - Immutability, Defensive Copying & Java Records)
 2026-11-28 -- 100 min (PostgreSQL - Architecture, Tablespaces, Sequences, Triggers, Constraints & Replica Identity)
+2026-11-30 -- 49 min (English Q&A - HashMap Architecture, Singly-Linked Node, Treeification & O(log N))
+2026-11-30 -- 70 min (Swedish - Samtal om spel, V2-regeln, moddar, ordförråd)
