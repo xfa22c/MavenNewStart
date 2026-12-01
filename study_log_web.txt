@@ -275,3 +275,5 @@
 2026-11-28 -- 100 min (PostgreSQL - Architecture, Tablespaces, Sequences, Triggers, Constraints & Replica Identity)
 2026-11-30 -- 49 min (English Q&A - HashMap Architecture, Singly-Linked Node, Treeification & O(log N))
 2026-11-30 -- 70 min (Swedish - Samtal om spel, V2-regeln, moddar, ordförråd)
+2026-12-01 -- 44 min (English Q&A - PostgreSQL B-Tree, ACID, WAL & Constraints: UNIQUE, CHECK)
+2026-12-01 -- 42 min (PostgreSQL - Constraints, Foreign Keys, one-to-many & many-to-many Relationships, Junction Tables & DDL)
