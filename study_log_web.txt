@@ -279,3 +279,6 @@
 2026-12-01 -- 42 min (PostgreSQL - Constraints, Foreign Keys, one-to-many & many-to-many Relationships, Junction Tables & DDL)
 2026-12-02 -- 45 min (English Q&A - Relational DB Architecture, Orders & Items, Immutable Snapshots, Foreign Keys)
 2026-12-02 -- 56 min (Swedish - Preteritum, V2-regeln, modala verb, dubbel bestämdhet, rumsadverb & textöversättning)
+2026-12-03 -- 129 min (Void Linux - Deleted elogind, fixed sound and disk mounting)
+2026-12-03 -- 46 min (English Q&A - BigDecimal vs Double, Constraints, UUIDv7 vs Serial, SQL Three-Valued Logic NULL, pitfall)
+2026-12-03 -- 45 min (PostgreSQL - GROUP BY (folders explanation), HAVING vs WHERE, Aggregates COUNT, SUM & AVG, Subqueries, IN keyword)
