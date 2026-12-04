@@ -282,5 +282,5 @@
 2026-12-03 -- 129 min (Void Linux - Deleted elogind, fixed sound and disk mounting)
 2026-12-03 -- 46 min (English Q&A - BigDecimal vs Double, Constraints, UUIDv7 vs Serial, SQL Three-Valued Logic NULL, pitfall)
 2026-12-03 -- 45 min (PostgreSQL - GROUP BY (folders explanation), HAVING vs WHERE, Aggregates COUNT, SUM & AVG, Subqueries, IN keyword)
-2026-12-04 -- 73 min (English reading - PostgreSQL pitfalls (Execution order, LIMIT/OFFSET, COALESCE & NULLIF, Aggregates & NULL, COUNT(*) pitfall)
+2026-12-04 -- 73 min (English reading - PostgreSQL pitfalls (Execution order, LIMIT/OFFSET, COALESCE & NULLIF, Aggregates & NULL, COUNT(*) pitfall))
 2026-12-04 -- 59 min (Swedish - En vinterkväll i Boden (konjunktioner, om vs efter (tid), rumsadverb hem/hemma, dubbel bestämdhet, V2-regeln))
