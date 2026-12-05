@@ -284,3 +284,5 @@
 2026-12-03 -- 45 min (PostgreSQL - GROUP BY (folders explanation), HAVING vs WHERE, Aggregates COUNT, SUM & AVG, Subqueries, IN keyword)
 2026-12-04 -- 73 min (English reading - PostgreSQL pitfalls (Execution order, LIMIT/OFFSET, COALESCE & NULLIF, Aggregates & NULL, COUNT(*) pitfall))
 2026-12-04 -- 59 min (Swedish - En vinterkväll i Boden (konjunktioner, om vs efter (tid), rumsadverb hem/hemma, dubbel bestämdhet, V2-regeln))
+2026-12-05 -- 59 min (English Q&A - PostgreSQL pitfalls (Execution order, WHERE vs HAVING, LIMIT/OFFSET, COALESCE/NULLIF, Aggregates)
+2026-12-05 -- 58 min (PostgreSQL - JOIN (INNER, LEFT, RIGHT) WHERE pitfall, UNION/INTERSECT/EXCEPT, VIEW & LOOP)
