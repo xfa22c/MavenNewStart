@@ -286,3 +286,5 @@
 2026-12-04 -- 59 min (Swedish - En vinterkväll i Boden (konjunktioner, om vs efter (tid), rumsadverb hem/hemma, dubbel bestämdhet, V2-regeln))
 2026-12-05 -- 59 min (English Q&A - PostgreSQL pitfalls (Execution order, WHERE vs HAVING, LIMIT/OFFSET, COALESCE/NULLIF, Aggregates)
 2026-12-05 -- 58 min (PostgreSQL - JOIN (INNER, LEFT, RIGHT) WHERE pitfall, UNION/INTERSECT/EXCEPT, VIEW & LOOP)
+2026-12-07 -- 44 min (English Q&A - PostgreSQL (INNER & LEFT JOIN, WHERE pitfall, UNION vs UNION ALL, EXCEPT & VIEW)
+2026-12-07 -- 64 min Swedish - Hörförståelse (Brandman Sam: Spionlekar, talspråk & nytt ordförråd)
