@@ -288,3 +288,5 @@
 2026-12-05 -- 58 min (PostgreSQL - JOIN (INNER, LEFT, RIGHT) WHERE pitfall, UNION/INTERSECT/EXCEPT, VIEW & LOOP)
 2026-12-07 -- 44 min (English Q&A - PostgreSQL (INNER & LEFT JOIN, WHERE pitfall, UNION vs UNION ALL, EXCEPT & VIEW)
 2026-12-07 -- 64 min (Swedish - Hörförståelse (Brandman Sam: Spionlekar, talspråk & nytt ordförråd)
+2026-12-08 -- 53 min (English Q&A - PostgreSQL (GROUP BY NULL, NOT IN + NULL trap & NOT EXISTS, FUNCTION & BEFORE/AFTER TRIGGER))
+2026-12-08 -- 66 min (PostgreSQL - DISTINCT, COUNT(DISTINCT), IN vs EXISTS, NOT EXISTS & NOT IN vs EXCEPT)
