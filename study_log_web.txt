@@ -290,3 +290,5 @@
 2026-12-07 -- 64 min (Swedish - Hörförståelse (Brandman Sam: Spionlekar, talspråk & nytt ordförråd)
 2026-12-08 -- 53 min (English Q&A - PostgreSQL (GROUP BY NULL, NOT IN + NULL trap & NOT EXISTS, FUNCTION & BEFORE/AFTER TRIGGER))
 2026-12-08 -- 66 min (PostgreSQL - DISTINCT, COUNT(DISTINCT), IN vs EXISTS, NOT EXISTS & NOT IN vs EXCEPT)
+2026-12-09 -- 57 min (English Q&A - PostgreSQL (DISTINCT, COUNT(DISTINCT), IN vs EXISTS/NOT EXISTS, EXCEPT, BEFORE/AFTER triggers & LEFT JOIN WHERE trap))
+2026-12-09 -- 81 min (Swedish - Hörförståelse (Brandman Sam, imperativ och frågeordföljd, talspråk och nytt ordförråd))
