@@ -292,3 +292,5 @@
 2026-12-08 -- 66 min (PostgreSQL - DISTINCT, COUNT(DISTINCT), IN vs EXISTS, NOT EXISTS & NOT IN vs EXCEPT)
 2026-12-09 -- 57 min (English Q&A - PostgreSQL (DISTINCT, COUNT(DISTINCT), IN vs EXISTS/NOT EXISTS, EXCEPT, BEFORE/AFTER triggers & LEFT JOIN WHERE trap))
 2026-12-09 -- 81 min (Swedish - Hörförståelse (Brandman Sam, imperativ och frågeordföljd, talspråk och nytt ordförråd))
+2026-12-10 -- 49 min (English Q&A - PostgreSQL (LEFT JOIN ON vs WHERE, DISTINCT, COALESCE/NULLIF, MATERIALIZED VIEW) & Java Core (String Pool, immutability, StringBuilder))
+2026-12-10 -- 74 min (PostgreSQL - Transactions (isolation levels, FOR UPDATE) & Indexes (B-Tree, composite index, EXPLAIN ANALYZE))
