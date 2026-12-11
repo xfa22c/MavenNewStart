@@ -294,3 +294,5 @@
 2026-12-09 -- 81 min (Swedish - Hörförståelse (Brandman Sam, imperativ och frågeordföljd, talspråk och nytt ordförråd))
 2026-12-10 -- 49 min (English Q&A - PostgreSQL (LEFT JOIN ON vs WHERE, DISTINCT, COALESCE/NULLIF, MATERIALIZED VIEW) & Java Core (String Pool, immutability, StringBuilder))
 2026-12-10 -- 74 min (PostgreSQL - Transactions (isolation levels, FOR UPDATE) & Indexes (B-Tree, composite index, EXPLAIN ANALYZE))
+2026-12-11 -- 51 min (English Q&A - PostgreSQL (FOR UPDATE Keyword, READ COMMITTED vs REPEATABLE READ Isolation levels, B-Tree & composite indexes, EXPLAIN ANALYZE))
+2026-12-11 -- 80 min (Swedish - Läsförståelse och skrivning (IT-svenska - Java Core, rumsbeskrivning, olika betydelser av "om", V2-ordföljd och nytt ordförråd))
