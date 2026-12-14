@@ -298,3 +298,5 @@
 2026-12-11 -- 80 min (Swedish - Läsförståelse och skrivning (IT-svenska - Java Core, rumsbeskrivning, olika betydelser av "om", V2-ordföljd och nytt ordförråd))
 2026-12-12 -- 61 min (English Q&A - PostgreSQL (EXPLAIN ANALYZE, B-Tree & composite indexes, FOR UPDATE keyword, isolation levels & NOT EXISTS vs NOT IN))
 2026-12-12 -- 86 min (PostgreSQL - CTE (WITH) & Window Functions (OVER, PARTITION BY, ROW_NUMBER, DESC))
+2026-12-14 -- 70 min (English Q&A - PostgreSQL (CTE (WITH keyword), OVER keyword, PARTITION BY vs GROUP BY & ROW_NUMBER ORDER BY DESC))
+2026-12-14 -- 69 min (Swedish - Repetition och läsförståelse (placering står/ligger, V2-ordföljd, beskrivning av Luleå och Boden, kort skrivning och nytt ordförråd))
