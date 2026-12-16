@@ -302,3 +302,5 @@
 2026-12-14 -- 69 min (Swedish - Repetition och läsförståelse (placering står/ligger, V2-ordföljd, beskrivning av Luleå och Boden, kort skrivning och nytt ordförråd))
 2026-12-15 -- 60 min (English Q&A - Java Core (equals/hashCode contract, checked vs unchecked exceptions, try-with-resources) & PostgreSQL (CTE WITH, ROW_NUMBER OVER, composite B-Tree index, READ COMMITTED vs REPEATABLE READ & NOT EXISTS vs NOT IN))
 2026-12-15 -- 54 min (Jakarta EE - Overview & Servlets (doGet/doPost, forward vs sendRedirect & Post-Redirect-Get, lifecycle, thread safety, pitfalls & Request/Session/Application scopes))
+2026-12-16 -- 62 min (English Q&A - Jakarta EE Servlets (lifecycle, thread safety, forward vs sendRedirect & Post-Redirect-Get, IllegalStateException & parameter pitfalls, Request/Session/Cookie/Application scopes) & Java Core (ArrayList vs LinkedList internals & Big-O))
+2026-12-16 -- 71 min (Swedish - Hörförståelse (Lätt svenska med Oskar, opersonligt "man", partikelverb hänga med och spola tillbaka, fraser och nytt ordförråd))
