@@ -304,3 +304,5 @@
 2026-12-15 -- 54 min (Jakarta EE - Overview & Servlets (doGet/doPost, forward vs sendRedirect & Post-Redirect-Get, lifecycle, thread safety, pitfalls & Request/Session/Application scopes))
 2026-12-16 -- 62 min (English Q&A - Jakarta EE Servlets (lifecycle, thread safety, forward vs sendRedirect & Post-Redirect-Get, IllegalStateException & parameter pitfalls, Request/Session/Cookie/Application scopes) & Java Core (ArrayList vs LinkedList internals & Big-O))
 2026-12-16 -- 71 min (Swedish - Hörförståelse (Lätt svenska med Oskar, opersonligt "man", partikelverb hänga med och spola tillbaka, fraser och nytt ordförråd))
+2026-12-17 -- 51 min (English Q&A - Java Core (ArrayList vs LinkedList, equals/hashCode, interface vs abstract class), Jakarta Servlets (doGet/doPost, UTF-8 encoding, URL mapping), JDBC PreparedStatement & PostgreSQL (ROW_NUMBER/OVER/CTE & FOR UPDATE))
+2026-12-17 -- 56 min (Jakarta EE - JSP & JSTL (JSP compilation to Servlet, PrintWriter class, Expression Language - ${...} & getters, scope order, JSTL c:if/c:forEach/c:out & XSS injection, static & dynamic include, contextPath, UTF-8 & WEB-INF hiding))
