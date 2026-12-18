@@ -306,3 +306,5 @@
 2026-12-16 -- 71 min (Swedish - Hörförståelse (Lätt svenska med Oskar, opersonligt "man", partikelverb hänga med och spola tillbaka, fraser och nytt ordförråd))
 2026-12-17 -- 51 min (English Q&A - Java Core (ArrayList vs LinkedList, equals/hashCode, interface vs abstract class), Jakarta Servlets (doGet/doPost, UTF-8 encoding, URL mapping), JDBC PreparedStatement & PostgreSQL (ROW_NUMBER/OVER/CTE & FOR UPDATE))
 2026-12-17 -- 56 min (Jakarta EE - JSP & JSTL (JSP compilation to Servlet, PrintWriter class, Expression Language - ${...} & getters, scope order, JSTL c:if/c:forEach/c:out & XSS injection, static & dynamic include, contextPath, UTF-8 & WEB-INF hiding))
+2026-12-18 -- 72 min (English Q&A - Jakarta EE JSP (compilation, PrintWriter, EL getters & scope order, static vs dynamic include, WEB-INF JSP hiding, contextPath) & JSTL (taglib, c:out & XSS injections) & Java Core (interface & abstract classes access modifiers))
+2026-12-18 -- 44 min (Swedish - Grammatik (huvudsats V2-ordföljd och bisats BIFF-regeln med inte/aldrig/ofta efter att, om, när och eftersom))
