@@ -18,7 +18,7 @@
       <p>
         <label>Тема урока: </label><br>
         <label>
-          <input type="text" name="topic" required>
+            <input type="text" name="topic" size="100" required>
         </label>
       </p>
       <p>
